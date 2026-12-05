@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2026年12月5日 星期六</p>
-    <p class="updated">最后更新 17:00 · 共 7 条</p>
+    <p class="updated">最后更新 11:30 · 共 9 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -535,6 +535,26 @@
     <h2>今天</h2>
 
     <ol class="today">
+      <li class="newmark">
+        <span>11:30 新增</span>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>今天起飞远途机票要多付 10 块燃油费</h3>
+        <p>从 12 月 5 日起，飞 800 公里以上的航线，每位成人的燃油附加费涨了 10 元，现在是 150 元；800 公里以内还是 80 元，没变。近期要买远途机票的，算总价时记得把这 10 块加上。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>12 月起买电动自行车，必须是新国标加 3C 认证</h3>
+        <p>现在市面上卖的电动自行车，都得符合新版强制安全标准，并且通过 3C 认证。买车时看车身或合格证上有没有 3C 标志，别贪便宜买到没认证的库存车。已经在骑的旧车，具体怎么管以当地规定为准。</p>
+      </li>
+
+      <li class="divider">
+        <span>17:00 发的</span>
+      </li>
+
       <li>
         <span class="label you">影响你</span>
         <h3>周五 A 股上午 10 点突然跳水</h3>
@@ -640,6 +660,7 @@
       <li><a href="https://m.jiemian.com/article/13939497.html">界面新闻（蔡天凤案）</a></li>
       <li><a href="https://rebang.today/home?tab=douyin">抖音热榜（rebang.today）</a></li>
       <li><a href="https://rebang.today/home?tab=weibo">微博热搜（rebang.today）</a></li>
+      <li><a href="https://www.bjnews.com.cn/detail/1796080561129231.html">新京报（燃油附加费、电动自行车新国标）</a></li>
     </ul>
   </footer>
 
@@ -651,7 +672,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2026-12-05/1";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2026-12-05/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
