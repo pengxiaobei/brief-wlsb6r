@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2026年12月10日 星期四</p>
-    <p class="updated">最后更新 11:30 · 共 6 条</p>
+    <p class="updated">最后更新 17:00 · 共 7 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -535,6 +535,20 @@
     <h2>今天</h2>
 
     <ol class="today">
+      <li class="newmark">
+        <span>17:00 新增</span>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>美联储今年第二次加息，金价应声跳水</h3>
+        <p>美联储宣布加息，这是今年第二次。利率变高后，不生利息的黄金就没那么划算，金价当场往下掉。手里有黄金、黄金基金或美股基金的人，这两天价格会抖，别在情绪上头时追着买或割肉。房贷、存款利率不会因此马上变。</p>
+      </li>
+
+      <li class="divider">
+        <span>11:30 发的</span>
+      </li>
+
       <li>
         <span class="label you">影响你</span>
         <h3>寒潮还在，中东部降温 6 到 10 度</h3>
@@ -628,6 +642,7 @@
       <li><a href="https://finance.sina.cn/2026-12-06/detail-inkcerxs7259233.d.html?vt=4">新浪财经 泉州太原火灾约谈</a></li>
       <li><a href="https://cj.sina.com.cn/articles/view/1784473157/6a5ce645020042mn7">新浪财经 梁杰财事件</a></li>
       <li><a href="https://rebang.today/home?tab=weibo">微博热搜 rebang.today</a></li>
+      <li><a href="https://rebang.today/home?tab=weibo">微博热搜 rebang.today（12/10 17:00）</a></li>
     </ul>
   </footer>
 
@@ -639,7 +654,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2026-12-10/1";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2026-12-10/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
