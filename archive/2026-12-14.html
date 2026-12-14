@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2026年12月14日 星期一</p>
-    <p class="updated">最后更新 11:30 · 共 7 条</p>
+    <p class="updated">最后更新 07:00 · 共 8 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -535,6 +535,20 @@
     <h2>今天</h2>
 
     <ol class="today">
+      <li class="newmark">
+        <span>07:00 新增</span>
+      </li>
+
+      <li>
+        <span class="label talk">在聊</span>
+        <h3>甘肃会宁 5.8 级地震，已有 60 多人遇难</h3>
+        <p>今天凌晨 5 点多，甘肃白银会宁县发生 5.8 级地震，甘肃、宁夏两地合计已有 60 多人遇难，一百多人受伤，六千多间房屋倒了或受损。国家已把救灾响应提到二级，中央先拨了 1.4 亿元救灾钱。人数还会随救援变化。在甘肃、宁夏有亲友的，先打电话确认平安；想捐款的，认准红十字会等官方渠道。</p>
+      </li>
+
+      <li class="divider">
+        <span>11:30 发的</span>
+      </li>
+
       <li>
         <span class="label you">影响你</span>
         <h3>新火车时刻表的票今天起开卖</h3>
@@ -640,6 +654,7 @@
       <li><a href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/">9to5mac GPT-6.3 Astra</a></li>
       <li><a href="https://wap.eastmoney.com/a/202612103951534690.html">东方财富 油价搁浅</a></li>
       <li><a href="https://finance.eastmoney.com/a/202612133954374178.html">东方财富 邹城地震</a></li>
+      <li><a href="http://www.news.cn/politics/20261214/3326da157cef44e2be50a08a9ce5ff1f/c.html">新华网</a></li>
     </ul>
   </footer>
 
@@ -651,7 +666,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2026-12-14/1";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2026-12-14/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
