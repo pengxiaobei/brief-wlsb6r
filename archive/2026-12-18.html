@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2026年12月18日 星期五</p>
-    <p class="updated">最后更新 07:00 · 共 8 条</p>
+    <p class="updated">最后更新 17:00 · 共 10 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -535,6 +535,26 @@
     <h2>今天</h2>
 
     <ol class="today">
+      <li class="newmark">
+        <span>17:00 新增</span>
+      </li>
+
+      <li>
+        <span class="label talk">在聊</span>
+        <h3>日本北海道东部发生 7.2 级地震</h3>
+        <p>震中在北海道东边的海里，陆地上最大震感是别海町的 5 级强（站不稳、家具会动的程度）。日本气象厅只发了“海面略有变动”的提示，没有海啸危险，当地也没有停电的消息。近期要去北海道的人，出发前看一下航班和当地交通通知，别信没来源的“海啸”传言。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>7 个月男婴卡在床围栏间窒息，家有宝宝查一下</h3>
+        <p>这条今天挂在微博热搜。据热搜标题，孩子是被床边围栏卡住后窒息的。家里有婴儿床的，现在就量一下围栏的栏杆间距，和床垫之间别留能卡住头、脖子的缝，床里别放大枕头、厚被子、毛绒玩具。</p>
+      </li>
+
+      <li class="divider">
+        <span>07:00 发的</span>
+      </li>
+
       <li>
         <span class="label you">影响你</span>
         <h3>周末大范围降温雨雪，出远门先查路况</h3>
@@ -641,6 +661,7 @@
       <li><a href="https://news.ifeng.com/c/8yhzNBZe45D">凤凰网 智驾收费</a></li>
       <li><a href="https://news.sina.cn/2026-12-10/detail-inkcrskn6441502.d.html">新浪 油价</a></li>
       <li><a href="https://m.gmw.cn/2026-12/10/content_1304593871.htm">光明网 寒潮雨雪</a></li>
+      <li><a href="https://tenki.jp/forecaster/deskpart/2026/12/18/41690.html">tenki.jp 北海道地震</a></li>
     </ul>
   </footer>
 
@@ -652,7 +673,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2026-12-18/1";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2026-12-18/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
