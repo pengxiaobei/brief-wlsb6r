@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2026年12月22日 星期二</p>
-    <p class="updated">最后更新 07:00 · 共 14 条</p>
+    <p class="updated">最后更新 11:30 · 共 17 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -536,7 +536,29 @@
 
     <ol class="today">
       <li class="newmark">
-        <span>07:00 新增</span>
+        <span>11:30 新增</span>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>流感上来了，疫苗该打就打</h3>
+        <p>中国疾控中心说，12 月到明年 1 月通常是流感高峰，广东这两天也发了接种倡议，碰上这波降温更要当心。打疫苗是最管用的预防办法，家里有老人、小孩、孕妇或慢性病人的优先安排。发烧咳嗽就少往人多的地方去。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>追觅资金吃紧，京东说要注资</h3>
+        <p>做扫地机器人的追觅最近拖欠供应商货款，有员工反映工资迟发。京东今天宣布给它投钱帮忙恢复经营，金额没说。家里有追觅产品的，把发票和订单截图存好，万一要修能用上；打算买的，先问清保修由谁负责。</p>
+      </li>
+
+      <li>
+        <span class="label talk">在聊</span>
+        <h3>浏阳烟花厂爆炸调查结果公布</h3>
+        <p>今年 5 月 4 日那起爆炸造成 38 人死亡、62 人受伤。调查认定厂里超人数、超药量生产，监管部门长期没管住；37 人被立案侦查，73 名公职人员被问责。快过年了，买烟花认准有许可证的正规销售点。</p>
+      </li>
+
+      <li class="divider">
+        <span>07:00 发的</span>
       </li>
 
       <li>
@@ -561,6 +583,10 @@
         <span class="label tech">科技</span>
         <h3>星舰助推器被发射塔接住了</h3>
         <p>马斯克旗下公司的巨型火箭「星舰」完成第 16 次试飞，下面负责推上天的那一截飞回来，被发射塔的机械臂接住了，还顺利放出 24 颗上网卫星。这套办法是为了让火箭反复用、降低成本。上面的飞船能不能也接回来，查到的报道里还没有结果。</p>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>上面的飞船还没到返回的时候。按飞行安排，它要到北京时间 23 日凌晨 3 点半前后才尝试让发射塔接住，检查不过关就改成落进海里。</p>
+        </div>
       </li>
 
       <li class="divider">
@@ -603,6 +629,10 @@
         <span class="label you">影响你</span>
         <h3>油价 24 日夜里又到调价窗口</h3>
         <p>12 月 10 日那轮油价没动，已经是今年第三次「不调」。下一个调价窗口是 12 月 24 日 24 点，这是媒体测算的，具体涨跌要看这几天国际油价怎么走，官方还没有定。想加油的，等 25 号早上看结果再决定也来得及。</p>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>机构现在的测算是大概率降价，92 号汽油每升大约便宜 0.25 到 0.3 元，最终以官方公布为准。油箱还够用的话，等 24 日半夜调完再加。</p>
+        </div>
       </li>
 
       <li>
@@ -699,6 +729,12 @@
       <li><a href="https://www.sohu.com/a/1117744428_115831">搜狐·内存价格预测</a></li>
       <li><a href="https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeyhzy8390306.shtml">新浪财经·耐克杜兰特</a></li>
       <li><a href="https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/">SpacePolicyOnline·星舰</a></li>
+      <li><a href="https://www.thepaper.cn/newsDetail_forward_34700619">澎湃新闻·油价测算</a></li>
+      <li><a href="https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline">Space.com·星舰返回安排</a></li>
+      <li><a href="https://www.chinacdc.cn/jkts/ydjkfxts/202612/t20261209_1843492.html">中国疾控中心·流感提示</a></li>
+      <li><a href="https://news.qq.com/rain/a/20261222A0CRFN00">腾讯新闻·京东注资追觅</a></li>
+      <li><a href="https://m.huxiu.com/article/4915383.html">虎嗅·追觅欠款</a></li>
+      <li><a href="https://m.21jingji.com/article/20261222/herald/217fc1bbc178a170b960fa2062cf8b88.html">21财经·浏阳事故调查</a></li>
     </ul>
   </footer>
 
@@ -710,7 +746,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2026-12-22/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2026-12-22/3";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
