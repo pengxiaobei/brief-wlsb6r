@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2026年12月24日 星期四</p>
-    <p class="updated">最后更新 07:00 · 共 13 条</p>
+    <p class="updated">最后更新 11:30 · 共 15 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -536,7 +536,23 @@
 
     <ol class="today">
       <li class="newmark">
-        <span>07:00 新增</span>
+        <span>11:30 新增</span>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>开取暖器，别开着走人</h3>
+        <p>天冷开始用取暖器了，要当心起火。广州有一户网购的取暖器第一次用，约 20 分钟就烧起来了。开着时别离开房间，别挨着沙发、床和窗帘，睡前和出门拔插头，电热毯也一样。</p>
+      </li>
+
+      <li>
+        <span class="label tech">科技</span>
+        <h3>腾讯版“龙虾”今天停运</h3>
+        <p>腾讯的 AI 助手 QClaw（能替你在电脑上干活的那种，外号“龙虾”）今天零点停了。用过的人注意：聊天记录和设置要在 2027 年 3 月 24 日前自己下载保存，过期就清掉。</p>
+      </li>
+
+      <li class="divider">
+        <span>07:00 发的</span>
       </li>
 
       <li>
@@ -575,6 +591,10 @@
         <span class="label you">影响你</span>
         <h3>油价今晚降，零点后再加油</h3>
         <p>今晚 24 点是今年最后一次调价，目前测算 92 号汽油每升能便宜 0.24 元左右，比前几天估的降得少了，以官方公布为准。50 升的油箱加满大约省 12 元，不急的话过了零点再加。</p>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>官方定了：今晚零点起 92 号汽油每升降 0.22 元，50 升的油箱加满省约 11 元。下次调价要等到 2027 年 1 月 8 日。</p>
+        </div>
       </li>
 
       <li>
@@ -596,6 +616,10 @@
         <div class="update">
           <span>07:00 更新</span>
           <p>官方通报当时厂里有 15 人上班，已救出 9 人，目前至少 2 人死亡。现场还可能再次爆炸，当地已转移 1000 多人，住附近的别靠近。</p>
+        </div>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>明火已扑灭，老板、经理、总工 3 人被警方控制。伤亡要更正一下口径：县里通报的是 5 人失联、1 人轻伤，还在搜救；前面说的“至少 2 人死亡”来自早先的新华社报道，县里通报没提。</p>
         </div>
       </li>
 
@@ -703,6 +727,10 @@
       <li><a href="https://chinajob.mohrss.gov.cn/h5/c/2026-11-09/635850.shtml">中国就业网·2027 年放假安排</a></li>
       <li><a href="https://www.sina.cn/news/detail/5379420404848311.html">新浪·上海打车变慢</a></li>
       <li><a href="https://thepaper.cn/newsDetail_forward_34774711">澎湃新闻·俄乌临时停火</a></li>
+      <li><a href="https://news.qq.com/rain/a/20261224A08AD000">腾讯新闻·新绛爆炸3人被控制</a></li>
+      <li><a href="https://m.21jingji.com/article/20261224/herald/d192a8ca3a19f496d71409ee8b26bd24.html">21财经·油价下调</a></li>
+      <li><a href="https://www.thepaper.cn/newsDetail_forward_34775331">澎湃新闻·取暖器起火</a></li>
+      <li><a href="https://www.sina.cn/news/detail/5379614953178869.html">新浪·腾讯龙虾停运</a></li>
     </ul>
   </footer>
 
@@ -714,7 +742,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2026-12-24/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2026-12-24/3";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
