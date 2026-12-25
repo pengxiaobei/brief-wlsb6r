@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2026年12月25日 星期五</p>
-    <p class="updated">最后更新 07:00 · 共 14 条</p>
+    <p class="updated">最后更新 11:30 · 共 16 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -536,7 +536,23 @@
 
     <ol class="today">
       <li class="newmark">
-        <span>07:00 新增</span>
+        <span>11:30 新增</span>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>油价降了，现在加油更省</h3>
+        <p>今天零点起汽油、柴油降价，92 号汽油每升大约便宜 2 毛 2，加满一箱能省十来块。这是今年最后一次调价，下一次调价时间是 1 月 8 日。</p>
+      </li>
+
+      <li>
+        <span class="label talk">在聊</span>
+        <h3>华为 22 岁员工坠亡引热议</h3>
+        <p>这名员工今年 9 月刚入职，12 月 21 日在深圳的员工宿舍坠楼身亡。家属称其生前被带教的老员工冷落、言语打压。目前这主要是家属一方的说法，没看到华为正式回应，也没有官方调查结论。</p>
+      </li>
+
+      <li class="divider">
+        <span>07:00 发的</span>
       </li>
 
       <li>
@@ -574,6 +590,10 @@
         <div class="update">
           <span>07:00 更新</span>
           <p>这波过后，30 日到元旦当天还有一股冷空气，江南、华南、西南、东北等地要再降温，多数降 4 到 6℃，东北部分地方降得更多。跨年要出门的多带件厚衣服。</p>
+        </div>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>周日（27 日）早上是最冷的时候，南京、上海、杭州、贵阳最低气温可能到零下。那天要早出门的，衣服穿厚点。</p>
         </div>
       </li>
 
@@ -621,6 +641,10 @@
         <span class="label talk">在聊</span>
         <h3>15 岁少年做 CT 时摔下身亡</h3>
         <p>广东湛江一名少年在医院做增强 CT（打药后扫描）时从检查床摔下，抢救无效死亡。家属和医院对经过说法不一，检查室没监控，卫健部门已介入，结论还没出。带孩子做检查，可以先问清怎么固定、能不能陪。</p>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>医院今天通报：孩子因恶性淋巴瘤住院，做检查时突然烦躁，从检查床跌落。当班技师已暂停临床工作，病历和监控录像已封存，责任还要等调查结果。</p>
+        </div>
       </li>
 
       <li>
@@ -707,6 +731,10 @@
       <li><a href="https://finance.people.com.cn/n1/2026/1222/c1004-40855875.html">人民网·商务部回应芯片法案</a></li>
       <li><a href="https://m.21jingji.com/article/20261224/herald/a8a57b00e0c452d099cf35c6848f6627.html">21财经·元旦前后冷空气</a></li>
       <li><a href="https://www.thepaper.cn/newsDetail_forward_34777222">澎湃新闻·商务部谈以旧换新</a></li>
+      <li><a href="https://www.sina.cn/weibo/detail/5379687761053869.html">新浪新闻·油价下调</a></li>
+      <li><a href="https://news.qq.com/rain/a/20261225A0D8QS00">腾讯新闻·华为员工坠亡</a></li>
+      <li><a href="https://thepaper.cn/newsDetail_forward_34785954">澎湃新闻·寒潮最冷时段</a></li>
+      <li><a href="https://www.thepaper.cn/newsDetail_forward_34784649">澎湃新闻·医院通报少年CT事件</a></li>
     </ul>
   </footer>
 
@@ -718,7 +746,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2026-12-25/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2026-12-25/3";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
