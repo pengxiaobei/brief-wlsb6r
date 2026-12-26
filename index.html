@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2026年12月26日 星期六</p>
-    <p class="updated">最后更新 07:00 · 共 13 条</p>
+    <p class="updated">最后更新 11:30 · 共 16 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -536,7 +536,29 @@
 
     <ol class="today">
       <li class="newmark">
-        <span>07:00 新增</span>
+        <span>11:30 新增</span>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>开混动车的，明年要交车船税</h3>
+        <p>1 月 1 日起，插电混动和增程车不再免车船税，以前买的车也一样要交。按发动机大小收，常见的 1.5 升一年大约 300 到 540 元，各省不同。省油车原来的减半优惠也取消了，纯电小客车还是不用交。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>元旦起医保能报的药变了</h3>
+        <p>新版医保药品目录 1 月 1 日起执行，新增 107 种药，有治肿瘤、罕见病、慢性病的，同时调出 34 种。家里有人长期吃药或在用自费药的，下次开药时问医生一句：这药现在能不能报、原来的药还报不报。</p>
+      </li>
+
+      <li>
+        <span class="label talk">在聊</span>
+        <h3>四川泸县下午地震 4.5 级</h3>
+        <p>26 日下午 4 点 58 分，泸州市泸县发生 4.5 级地震，四川、重庆有人感到晃动。当天早上那里还震过一次 3.9 级。目前没查到伤亡通报，有亲友在那一带的可以问一声。</p>
+      </li>
+
+      <li class="divider">
+        <span>07:00 发的</span>
       </li>
 
       <li>
@@ -587,6 +609,10 @@
         <span class="label you">影响你</span>
         <h3>股市大跌后，官方说要稳</h3>
         <p>周五 A 股很惨，个股中间水平跌了 3% 多，小公司股票跌得更狠。央行对外发布的季度会议内容里提到，要完善稳住股市的办法、保证市场不缺钱，证监会也在和央行商量。目前只是表态，具体怎么做还没出，别当成马上会涨。</p>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>央行和证监会负责人的会谈其实是 24 日开的，在周五大跌之前。会上谈到改进“国家队”的托市资金（大跌时出手买股票稳住市场），但没公布多少钱、怎么做。</p>
+        </div>
       </li>
 
       <li>
@@ -692,6 +718,10 @@
       <li><a href="https://www.ithome.com/1/047/744.htm">IT之家·北京移动境外来电</a></li>
       <li><a href="https://www.21jingji.com/article/20261224/herald/d192a8ca3a19f496d71409ee8b26bd24.html">21经济网·油价下调</a></li>
       <li><a href="https://m.gmw.cn/2026-12/25/content_1304598108.htm">光明网·低温心脑血管提示</a></li>
+      <li><a href="https://www.gov.cn/zhengce/zhengceku/202607/content_7074231.htm">中国政府网·车船税公告</a></li>
+      <li><a href="https://m.21jingji.com/article/20261224/herald/90540c60d61c35b427a9e48468c3e23f.html">21财经·新版医保目录</a></li>
+      <li><a href="https://www.thepaper.cn/newsDetail_forward_34793130">澎湃新闻·泸县地震</a></li>
+      <li><a href="https://stock.hexun.com/2026-12-25/225471024.html">和讯·央行证监会会谈</a></li>
     </ul>
   </footer>
 
@@ -703,7 +733,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2026-12-26/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2026-12-26/3";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
