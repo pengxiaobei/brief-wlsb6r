@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2026年12月26日 星期六</p>
-    <p class="updated">最后更新 11:30 · 共 16 条</p>
+    <p class="updated">最后更新 17:00 · 共 18 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -536,7 +536,23 @@
 
     <ol class="today">
       <li class="newmark">
-        <span>11:30 新增</span>
+        <span>17:00 新增</span>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>太便宜的卤牛肉要当心</h3>
+        <p>央视曝光，湖北广水一家超市 39.9 元一斤的“卤牛腱子”，检测出来是纯猪肉，商家已被处罚。正常卤牛腱一斤大约 60 到 80 元。买熟食看到价格低一大截，尤其比生牛肉还便宜的，别买。</p>
+      </li>
+
+      <li>
+        <span class="label tech">科技</span>
+        <h3>幽门螺杆菌疫苗有苗头</h3>
+        <p>瑞典等地研究者发现，有些人体内天生有一种抗体，能挡住这种胃病细菌粘在胃上。照这个思路做的疫苗，让小鼠没得胃癌。但还没在人身上试过，查出感染的，该治还是听医生的，别等疫苗。</p>
+      </li>
+
+      <li class="divider">
+        <span>11:30 发的</span>
       </li>
 
       <li>
@@ -555,6 +571,10 @@
         <span class="label talk">在聊</span>
         <h3>四川泸县下午地震 4.5 级</h3>
         <p>26 日下午 4 点 58 分，泸州市泸县发生 4.5 级地震，四川、重庆有人感到晃动。当天早上那里还震过一次 3.9 级。目前没查到伤亡通报，有亲友在那一带的可以问一声。</p>
+        <div class="update">
+          <span>17:00 更新</span>
+          <p>泸州应急部门通报：暂无人员伤亡。房屋等受损情况还在核查。</p>
+        </div>
       </li>
 
       <li class="divider">
@@ -722,6 +742,9 @@
       <li><a href="https://m.21jingji.com/article/20261224/herald/90540c60d61c35b427a9e48468c3e23f.html">21财经·新版医保目录</a></li>
       <li><a href="https://www.thepaper.cn/newsDetail_forward_34793130">澎湃新闻·泸县地震</a></li>
       <li><a href="https://stock.hexun.com/2026-12-25/225471024.html">和讯·央行证监会会谈</a></li>
+      <li><a href="https://www.chinanews.com.cn/sh/2026/12-26/10755385.shtml">中新网·泸县地震伤亡情况</a></li>
+      <li><a href="https://www.thepaper.cn/newsDetail_forward_34793624">澎湃新闻·假卤牛肉</a></li>
+      <li><a href="https://finance.sina.com.cn/tech/discovery/2026-12-26/doc-inkfmuai5972461.shtml">新浪科技·幽门螺杆菌研究</a></li>
     </ul>
   </footer>
 
@@ -733,7 +756,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2026-12-26/3";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2026-12-26/4";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
