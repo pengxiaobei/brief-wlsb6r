@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2026年12月26日 星期六</p>
-    <p class="updated">最后更新 17:00 · 共 11 条</p>
+    <p class="updated">最后更新 07:00 · 共 13 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -535,6 +535,26 @@
     <h2>今天</h2>
 
     <ol class="today">
+      <li class="newmark">
+        <span>07:00 新增</span>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>油价降了，加满省约11元</h3>
+        <p>24 日半夜起，92 号汽油全国平均每升便宜 0.22 元，50 升的油箱加满大约少花 11 元。下一次调价要到 1 月 8 日半夜，元旦开车出门按降后的价加油就行。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>北京移动要关境外来电</h3>
+        <p>为了防诈骗，北京移动从 24 日起分批关掉境外来电和短信接收，关之前会发短信或由 10086 客服问你。要接国外电话、收验证码的，留意这条通知；被关了可给 10086 发短信开回来，来电发 KTGJLH，短信发 KTGJDX。</p>
+      </li>
+
+      <li class="divider">
+        <span>17:00 发的</span>
+      </li>
+
       <li>
         <span class="label you">影响你</span>
         <h3>这几笔钱，31 日前要交</h3>
@@ -551,6 +571,10 @@
         <span class="label you">影响你</span>
         <h3>明早很冷，30 日又降温</h3>
         <p>周日（27 日）早上是这波寒潮很冷的一个清晨，早出门穿厚点。之后几天气温慢慢回升，但 30 日到元旦还有一股冷空气，南方和东北等地多数要降 4 到 6℃。跨年要出门的，别看回暖了两天就穿少。</p>
+        <div class="update">
+          <span>07:00 更新</span>
+          <p>疾控、卫健、气象三部门提醒：到 27 日晚，低温容易诱发心脑血管病。有这类病的尽量少出门，清早和夜里别在户外锻炼，出门护好头和胸口。家里有老人的转告一声。</p>
+        </div>
       </li>
 
       <li>
@@ -665,6 +689,9 @@
       <li><a href="https://global.hk01.com/%E5%8D%B3%E6%97%B6%E5%9B%BD%E9%99%85/60425660/%E4%BF%84%E4%B9%8C%E5%9C%A3%E8%AF%9E%E5%81%9C%E7%81%AB%E4%BA%92%E6%8E%A7%E8%BF%9D%E8%A7%84-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E5%80%A1%E4%B8%89%E8%BD%AE%E5%81%9C%E7%81%AB-%E4%B8%8D%E9%97%B4%E6%96%AD">香港01·俄乌圣诞停火</a></li>
       <li><a href="https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfircm7124669.shtml">新浪财经·人民日报评上海打车</a></li>
       <li><a href="https://news.qq.com/rain/a/20261225A083ML00">腾讯新闻·蠕虫病毒预警</a></li>
+      <li><a href="https://www.ithome.com/1/047/744.htm">IT之家·北京移动境外来电</a></li>
+      <li><a href="https://www.21jingji.com/article/20261224/herald/d192a8ca3a19f496d71409ee8b26bd24.html">21经济网·油价下调</a></li>
+      <li><a href="https://m.gmw.cn/2026-12/25/content_1304598108.htm">光明网·低温心脑血管提示</a></li>
     </ul>
   </footer>
 
@@ -676,7 +703,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2026-12-26/1";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2026-12-26/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
