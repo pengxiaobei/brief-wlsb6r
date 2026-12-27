@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2026年12月27日 星期日</p>
-    <p class="updated">最后更新 07:00 · 共 10 条</p>
+    <p class="updated">最后更新 11:30 · 共 12 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -535,6 +535,26 @@
     <h2>今天</h2>
 
     <ol class="today">
+      <li class="newmark">
+        <span>11:30 新增</span>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>明天起火车车次大改</h3>
+        <p>28 日零点起全国铁路换新运行图，很多车次当天换新号，手里有票的出发前在 12306 核对车次和时间。字头也重分了，T、K 开头可能是高铁动车，别当成老式慢车。同天票价新规施行：商务座至少按 100 公里计价，短途坐可能贵不少；退票费分档没变。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>元旦起医保药品换新</h3>
+        <p>新版医保药品目录 1 月 1 日执行，新增 107 种药，涉及肿瘤、慢性病、罕见病等，同时调出 34 种。自己或家人长期吃药的，下次开药时问一句：常用药还能不能报，有没有新进目录、更合适的药。</p>
+      </li>
+
+      <li class="divider">
+        <span>07:00 发的</span>
+      </li>
+
       <li>
         <span class="label you">影响你</span>
         <h3>31 日前，打开个税 App</h3>
@@ -551,12 +571,20 @@
         <span class="label you">影响你</span>
         <h3>30 日起又一股冷空气</h3>
         <p>这两天气温慢慢回升，别急着收厚衣服：30 日到元旦还要降温，南方和东北等地多数降 4 到 6℃。广东、福建、江西、浙江南部等地 29 到 30 日有些地方有小雨，出门带把伞。</p>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>更新的预报降得比早上说的多：30 日到元旦，华北北部、东北要降 8 到 10℃，有的地方超过 12℃；西北、江南、华南、西南东部降 4 到 8℃。跨年出门按更冷的穿。</p>
+        </div>
       </li>
 
       <li>
         <span class="label tech">科技</span>
         <h3>公司付款账户被黑客盯上</h3>
         <p>据财新报道，黑客借助 AI 攻入一些公司的财务系统，直接指挥银行往外转钱，有企业被划走几百万元。自己或同事管公司付款的，提醒一下：大额转账要两个人复核，只许转给登记过的收款人，再设好限额。</p>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>财务软件公司金蝶建议：先停用软件直接连银行付款的功能，或在网银里打开“二次审核”（付款前再由人确认一次），并设好收款名单和限额。元旦放假前让财务查一遍。</p>
+        </div>
       </li>
 
       <li>
@@ -593,6 +621,10 @@
         <span class="label talk">在聊</span>
         <h3>中东又紧张起来</h3>
         <p>以色列 26 日说，在黎巴嫩首都一带打死了真主党武装的总参谋长，对方还没证实。伊朗前一天也放话：美国再动手，就打美国在中东的 AI 机房，地区石油出口也会中断。开车的可以留意之后的油价。</p>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>真主党 27 日清晨证实总参谋长身亡。停火以来以军这次打得离黎巴嫩首都最近，局势可能再升级。</p>
+        </div>
       </li>
     </ol>
   </section>
@@ -659,6 +691,13 @@
       <li><a href="https://www.sina.cn/weibo/detail/5380671750277350.html">新浪·幽门螺杆菌</a></li>
       <li><a href="https://k.sina.cn/article_1644114654_61ff32de02002eqwb.html">新浪新闻·以军称打死真主党将领</a></li>
       <li><a href="https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmcer6112428.shtml">新浪财经·伊朗警告</a></li>
+      <li><a href="https://news.qq.com/rain/a/20261226A0E6W600">腾讯新闻·元旦前后降温</a></li>
+      <li><a href="https://www.sina.cn/weibo/detail/5380548478633304.html">新浪·金蝶付款提示</a></li>
+      <li><a href="https://www.cna.com.tw/news/aopl/202612270078.aspx">中央社·真主党证实</a></li>
+      <li><a href="https://www.thepaper.cn/newsDetail_forward_34796364">澎湃新闻·铁路调图</a></li>
+      <li><a href="https://news.qq.com/rain/a/20261222A0DHY200">腾讯新闻·铁路票价新规</a></li>
+      <li><a href="https://m.gmw.cn/2026-12/25/content_39173987.htm">光明网·医保目录上新</a></li>
+      <li><a href="https://news.bjd.com.cn/2026/11/14/12030355.shtml">京报网·医保目录</a></li>
     </ul>
   </footer>
 
@@ -670,7 +709,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2026-12-27/1";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2026-12-27/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
