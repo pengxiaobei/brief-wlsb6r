@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2026年12月28日 星期一</p>
-    <p class="updated">最后更新 07:00 · 共 10 条</p>
+    <p class="updated">最后更新 11:30 · 共 12 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -535,10 +535,34 @@
     <h2>今天</h2>
 
     <ol class="today">
+      <li class="newmark">
+        <span>11:30 新增</span>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>证件过期重办，更多城市能网上办</h3>
+        <p>元旦起，护照、港澳通行证、台湾通行证过期了要重办，102 个城市户籍的人（16 岁以上，公职人员和军人除外）在网上就能办，不用跑大厅。这次新增合肥、温州、南通、唐山、赣州、三亚等 52 个地方。打开“国家移民管理局”App 看看自己户籍地在不在里面。</p>
+      </li>
+
+      <li>
+        <span class="label tech">科技</span>
+        <h3>黑客盯上公司账户，财务当心</h3>
+        <p>有黑客借 AI 帮忙，钻进公司的财务、办公系统，改掉收款信息，让银行照着打款，个别公司被划走几百万。出事的是“财务软件直接连银行付款”这条路。公司用这功能的话，提醒财务：加一道银行端人工确认，限定能收款的账户和金额，夜里和节假日关掉。</p>
+      </li>
+
+      <li class="divider">
+        <span>07:00 发的</span>
+      </li>
+
       <li>
         <span class="label you">影响你</span>
         <h3>30 日起猛降温，别被暖天骗了</h3>
         <p>今明两天多数地方回暖晴好，但 30 日到元旦冷空气杀到，很多地方降 4 到 8℃，华北北部和东北降 8 到 10℃，局地超过 12℃。南京 30 日还有 15℃，元旦只剩 1℃。厚衣服先别收，跨年夜出门多穿。</p>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>最新预报：寒潮主要是 31 日到 1 月 2 日这几天，还带雪。华北、内蒙古、东北、山东半岛有小到中雪，东北局部大雪，这些地方元旦出门、开车要防滑。</p>
+        </div>
       </li>
 
       <li>
@@ -587,6 +611,10 @@
         <span class="label talk">在聊</span>
         <h3>美国把矛头对准古巴</h3>
         <p>美军军舰和飞机最近出现在古巴附近，特朗普说要评估是否动武，古巴称已做好应对准备。美国国内民主党和部分共和党人反对开打。目前还没有动手。</p>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>动手了：美军 28 日出动战机空袭古巴，特朗普称打掉了无人机和导弹项目，古巴说有 1 人受伤。美方称暂时不打算再打。中国外交部谴责这次打击，说目前没有中国公民伤亡的报告。</p>
+        </div>
       </li>
 
       <li>
@@ -681,6 +709,11 @@
       <li><a href="https://www.chinanews.com.cn/gn/2026/12-28/10755805.shtml">中新网：人工智能法草案初审</a></li>
       <li><a href="https://k.sina.com.cn/article_7857201856_1d45362c001908y0xq.html">新浪新闻：国际热点</a></li>
       <li><a href="https://news.qq.com/rain/a/20261228A004YU00">腾讯新闻：海南物流园整改</a></li>
+      <li><a href="https://www.news.cn/20261228/ab35feb9e76241a9ba79ad56aeaede29/c.html">新华网：美国打击古巴</a></li>
+      <li><a href="http://news.10jqka.com.cn/20261228/c683345596.shtml">同花顺：外交部回应古巴遭打击</a></li>
+      <li><a href="https://life.gmw.cn/2026-12/28/content_39177348.htm">光明网：寒潮预报</a></li>
+      <li><a href="https://www.thepaper.cn/newsDetail_forward_34801236">澎湃新闻：出入境证件全程网办扩围</a></li>
+      <li><a href="https://m.21jingji.com/article/20261228/herald/ba4b279c14b2a28dc94a293c7f472c78.html">21财经：黑客入侵银企直连</a></li>
     </ul>
   </footer>
 
@@ -692,7 +725,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2026-12-28/1";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2026-12-28/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
