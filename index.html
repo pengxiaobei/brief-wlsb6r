@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2026年12月29日 星期二</p>
-    <p class="updated">最后更新 07:00 · 共 13 条</p>
+    <p class="updated">最后更新 11:30 · 共 18 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -536,7 +536,41 @@
 
     <ol class="today">
       <li class="newmark">
-        <span>07:00 新增</span>
+        <span>11:30 新增</span>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>元旦起医保能报的药多了</h3>
+        <p>新版医保药品目录 1 月 1 日开始用，多了 107 种药，涉及肿瘤、罕见病、慢性病、精神方面的病。家里有人长期吃自费药的，元旦后开药时问一句：这个药现在能不能报。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>插混车明年要交车船税了</h3>
+        <p>元旦起，插电混动车（包括增程车）不再免车船税，多数报道说已经买了的车也要交。这笔钱一般跟着交强险一起收，续保时会贵一点，具体多少看排量和所在省份。纯电小轿车还是不用交。</p>
+      </li>
+
+      <li>
+        <span class="label talk">在聊</span>
+        <h3>南大旧案告破？别转</h3>
+        <p>网上 29 日传 1996 年“南大碎尸案”破了、抓了个 91 岁老人。南京警方只说案子还在查，被害人家属的律师说抓到人的消息是假的。看到这类帖子先别转，等官方通报。</p>
+      </li>
+
+      <li>
+        <span class="label tech">科技</span>
+        <h3>DeepSeek 下午接连出故障</h3>
+        <p>29 日下午，DeepSeek 的网页和 App 一度提示“服务器繁忙”，修好后又出问题，这个月已经不是头几回了。靠它赶年底总结的，手机里再备一个别的 AI，写好的内容随手存下来。</p>
+      </li>
+
+      <li>
+        <span class="label tech">科技</span>
+        <h3>国内要给 AI 专门立法</h3>
+        <p>人工智能法草案 28 日第一次交给全国人大常委会审议，一共 81 条，思路是按风险高低分开管。现在只是头一轮讨论，还没通过，条文以后可能改，眼下对普通人使用没有变化。</p>
+      </li>
+
+      <li class="divider">
+        <span>07:00 发的</span>
       </li>
 
       <li>
@@ -568,6 +602,10 @@
         <div class="update">
           <span>07:00 更新</span>
           <p>最新预报说这次雨雪不多，对假期出行影响不大，要防的主要是降温和大风，阵风能到 6 到 8 级。山东烟台 31 日到元旦有小雪。</p>
+        </div>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>降温比之前报的猛：内蒙古中东部、东北和江南东部部分地方要降 10 到 12℃，个别地方超过 14℃，整个元旦假期都偏冷。回老家、出游的把厚衣服带上。</p>
         </div>
       </li>
 
@@ -713,6 +751,12 @@
       <li><a href="https://www.thepaper.cn/newsDetail_forward_34796187">澎湃新闻：元旦高速不免费</a></li>
       <li><a href="https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkftitx0096406.shtml">新浪财经：企业账户资金风险</a></li>
       <li><a href="https://finance.sina.com.cn/roll/2026-12-28/doc-inkfsxec0227206.shtml">新浪财经：多地结婚发钱与登记预约</a></li>
+      <li><a href="https://www.thepaper.cn/newsDetail_forward_34803218">澎湃新闻：插混车恢复征车船税</a></li>
+      <li><a href="https://feng.ifeng.com/c/8yjwO4yQfn4">凤凰网：存量车也要交车船税</a></li>
+      <li><a href="https://www.nbd.com.cn/articles/2026-12-29/4690506.html">每日经济新闻：南京警方回应</a></li>
+      <li><a href="https://news.qq.com/rain/a/20261229A0E4WM00">腾讯新闻：DeepSeek 故障</a></li>
+      <li><a href="https://www.chinanews.com.cn/gn/2026/12-28/10755837.shtml">中新网：人工智能法草案</a></li>
+      <li><a href="https://m.21jingji.com/article/20261229/herald/d5b95763117ea57df495f93ea2e26200.html">21财经：寒潮预报</a></li>
     </ul>
   </footer>
 
@@ -724,7 +768,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2026-12-29/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2026-12-29/3";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
