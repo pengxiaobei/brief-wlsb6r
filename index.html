@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2026年12月30日 星期三</p>
-    <p class="updated">最后更新 07:00 · 共 14 条</p>
+    <p class="updated">最后更新 11:30 · 共 16 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -536,7 +536,23 @@
 
     <ol class="today">
       <li class="newmark">
-        <span>07:00 新增</span>
+        <span>11:30 新增</span>
+      </li>
+
+      <li>
+        <span class="label talk">在聊</span>
+        <h3>多国提醒家里备点现金</h3>
+        <p>欧洲央行官员和加拿大、英国等建议家里放些现金，怕的是网络攻击让刷卡、手机支付一时用不了，不是说存款会没。这是国外的提醒，你想稳妥点，留几百块零钱就行。</p>
+      </li>
+
+      <li>
+        <span class="label talk">在聊</span>
+        <h3>周杰伦新年新歌上线</h3>
+        <p>新单曲《摇滚圣徒》今天零点上线，MV 中午 12 点首播。它是把老歌《圣徒》改成摇滚说唱版，原本是演唱会上的即兴改编，歌迷喊着要，就进棚录了。</p>
+      </li>
+
+      <li class="divider">
+        <span>07:00 发的</span>
       </li>
 
       <li>
@@ -574,6 +590,10 @@
         <div class="update">
           <span>07:00 更新</span>
           <p>中央气象台今早发了寒潮预警：内蒙古、黑龙江等局部降温超过 16℃，江南部分地方也要降 8 到 10℃以上。上海明天中午前后转冷，元旦假期气温只有个位数。</p>
+        </div>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>明天可能是不少地方今冬最冷的白天，呼和浩特最高只有零下 13℃，北京、银川也可能创今冬新低。好在冷得不久，1 月 2 日起北方先回暖，3 日轮到南方。</p>
         </div>
       </li>
 
@@ -733,6 +753,9 @@
       <li><a href="https://www.thepaper.cn/newsDetail_forward_34812328">澎湃新闻：寒潮预警</a></li>
       <li><a href="https://k.sina.cn/article_5952915720_162d2490806705agxm.html">新浪新闻：支付清算协会回应</a></li>
       <li><a href="https://www.thepaper.cn/newsDetail_forward_34808100">澎湃新闻：元旦出行提醒</a></li>
+      <li><a href="https://www.thepaper.cn/newsDetail_forward_34815344">澎湃新闻：跨年寒潮</a></li>
+      <li><a href="https://news.qq.com/rain/a/20261230A0C0PB00">腾讯新闻：多国提醒备现金</a></li>
+      <li><a href="https://finance.sina.com.cn/wm/2026-12-29/doc-inkfvnte1711827.shtml">新浪财经：周杰伦新单曲</a></li>
     </ul>
   </footer>
 
@@ -744,7 +767,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2026-12-30/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2026-12-30/3";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
