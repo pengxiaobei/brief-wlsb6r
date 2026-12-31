@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2026年12月31日 星期四</p>
-    <p class="updated">最后更新 07:00 · 共 15 条</p>
+    <p class="updated">最后更新 11:30 · 共 17 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -536,7 +536,23 @@
 
     <ol class="today">
       <li class="newmark">
-        <span>07:00 新增</span>
+        <span>11:30 新增</span>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>打零工也能奔职工医保</h3>
+        <p>医疗保障法明天起施行，鼓励没雇人的个体户、没在单位参保的兼职和灵活就业人员参加职工医保，职工医保通常报得比居民医保多。自己或家人是这种情况，节后问问当地医保局怎么参加、一个月交多少。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>开辅助驾驶，手眼别离岗</h3>
+        <p>汽车辅助驾驶（车帮你跟车、保持车道这类功能）的首个强制国家标准明天实施，对怎么盯着司机状态、怎么提醒用户都立了规矩。它只是帮手，开着也得看路，元旦跑长途别放手走神。</p>
+      </li>
+
+      <li class="divider">
+        <span>07:00 发的</span>
       </li>
 
       <li>
@@ -568,6 +584,10 @@
         <div class="update">
           <span>07:00 更新</span>
           <p>今天上午发了寒潮黄色预警，山西、东北、江淮、福建等地有些地方要降 8 到 12℃。元旦和 2 日贵州、湖南局部可能下冻雨，就是落地就结冰的雨，走路开车都要当心。</p>
+        </div>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>降温比早上说的更猛，东北局部能降 16℃ 以上。2 日早上，零度线会压到贵州中部、湖南北部、福建北部一带，这些地方出门防结冰。</p>
         </div>
       </li>
 
@@ -739,6 +759,9 @@
       <li><a href="https://m.gmw.cn/2026-12/30/content_1304599623.htm">光明网：外卖补贴十条</a></li>
       <li><a href="https://finance.cctv.com/2026/02/04/ARTIUXRfMZldD0ZZikTeiLQ4260204.shtml">央视网：车门把手新国标</a></li>
       <li><a href="https://www.sina.cn/news/detail/5381957710251621.html">新浪：小米 SU7 对撞案二审</a></li>
+      <li><a href="https://www.chinanews.com.cn/sh/2026/12-31/10757746.shtml">中新网：寒潮降温范围</a></li>
+      <li><a href="https://www.news.cn/legal/20261231/404c441e839049ab824d09c40e23e67e/c.html">新华网：1月起施行的新规</a></li>
+      <li><a href="https://m.gmw.cn/2026-12/30/content_1304599446.htm">光明网：辅助驾驶强制国标</a></li>
     </ul>
   </footer>
 
@@ -750,7 +773,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2026-12-31/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2026-12-31/3";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
