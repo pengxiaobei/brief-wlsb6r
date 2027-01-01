@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no">
+<title>今天 + 本周 · 2026年8月5日</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; }
+  h1, h2, h3, h4, p, ul, ol, figure { margin: 0; }
+  ul, ol { padding: 0; list-style: none; }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<style>
+  :root {
+    --paper:       #FAFBFC;
+    --ink:         #0F1418;
+    --ink-body:    #333F49;
+    --ink-faint:   #7A8792;
+    --hair:        #E3E8ED;
+    --fill:        #F0F3F6;
+
+    --talk:        #14625E;
+    --talk-fill:   #E4F0EE;
+    --you:         #A83E10;
+    --you-fill:    #FCEBE1;
+    --tech:        #35558A;
+    --tech-fill:   #E6ECF6;
+
+    --sans: "PingFang SC", "Hiragino Sans GB", "Source Han Sans SC", "Microsoft YaHei", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper:     #0F1216;
+      --ink:       #EAEFF4;
+      --ink-body:  #B3BFC9;
+      --ink-faint: #75828D;
+      --hair:      #232A31;
+      --fill:      #191F25;
+
+      --talk:      #5CC0B8;
+      --talk-fill: #122E2C;
+      --you:       #F2884F;
+      --you-fill:  #331B0F;
+      --tech:      #8AAEE0;
+      --tech-fill: #182233;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --paper:     #0F1216;
+    --ink:       #EAEFF4;
+    --ink-body:  #B3BFC9;
+    --ink-faint: #75828D;
+    --hair:      #232A31;
+    --fill:      #191F25;
+    --talk:      #5CC0B8;
+    --talk-fill: #122E2C;
+    --you:       #F2884F;
+    --you-fill:  #331B0F;
+    --tech:      #8AAEE0;
+    --tech-fill: #182233;
+  }
+
+  :root[data-theme="light"] {
+    --paper:     #FAFBFC;
+    --ink:       #0F1418;
+    --ink-body:  #333F49;
+    --ink-faint: #7A8792;
+    --hair:      #E3E8ED;
+    --fill:      #F0F3F6;
+    --talk:      #14625E;
+    --talk-fill: #E4F0EE;
+    --you:       #A83E10;
+    --you-fill:  #FCEBE1;
+    --tech:      #35558A;
+    --tech-fill: #E6ECF6;
+  }
+
+  body {
+    background: var(--paper);
+    color: var(--ink-body);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .sheet {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 44px 22px 100px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ---------- 报头 ---------- */
+
+  .masthead {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .masthead h1 {
+    margin: 0;
+    font-size: clamp(30px, 8vw, 40px);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.25;
+    color: var(--ink);
+  }
+
+  .masthead .date {
+    font-size: 15px;
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* 一天跑三轮，打开第一眼要能看到「更新到哪了」 */
+  .masthead .updated {
+    font-size: 13.5px;
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .masthead .updated:empty { display: none; }
+
+  /* ---------- 大区标题 ---------- */
+
+  .part {
+    margin-top: 68px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .part > h2 {
+    margin: 0;
+    font-size: clamp(26px, 7vw, 32px);
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+  }
+
+  .part > .sub {
+    margin: 10px 0 0;
+    font-size: 15.5px;
+    color: var(--ink-faint);
+    line-height: 1.7;
+  }
+
+  .part > .sub strong { color: var(--ink-body); font-weight: 600; }
+
+  /* ---------- 今天：五条 ---------- */
+
+  .today {
+    list-style: none;
+    margin: 40px 0 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+  }
+
+  .today li {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .label {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    align-self: flex-start;
+    padding: 3px 10px;
+    border-radius: 3px;
+    line-height: 1.6;
+  }
+
+  .label.talk { color: var(--talk); background: var(--talk-fill); }
+  .label.you  { color: var(--you);  background: var(--you-fill); }
+  .label.tech { color: var(--tech); background: var(--tech-fill); }
+
+  .today h3 {
+    margin: 0;
+    font-size: clamp(21px, 5.4vw, 24px);
+    font-weight: 700;
+    line-height: 1.5;
+    color: var(--ink);
+    letter-spacing: -0.005em;
+  }
+
+  /* 轮次分界：往下是早先几轮发的，读者上次多半已经看过 */
+  .today li.divider {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+    margin: 4px 0;
+  }
+
+  .today li.divider::before,
+  .today li.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--hair);
+  }
+
+  .today li.divider span {
+    font-size: 14px;
+    color: var(--ink-faint);
+    white-space: nowrap;
+  }
+
+  .today p {
+    margin: 0;
+    font-size: 16.5px;
+    line-height: 1.85;
+    color: var(--ink-body);
+  }
+
+  /* 最新一轮的标记。只在当天跑过不止一轮时出现——
+     首轮当天页面上不该有任何分段痕迹。 */
+  .today li.newmark {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: -26px;   /* 抵掉一部分 gap，让它贴住下面第一条 */
+  }
+
+  .today li.newmark span {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    line-height: 1.6;
+    padding: 3px 10px;
+    border-radius: 3px;
+    color: var(--paper);
+    background: var(--you);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* 后面几轮补的新进展：原文一个字不改，变化挂在下面。
+     放在 .today p 之后 —— 两条选择器权重相同，靠顺序取胜。 */
+  .update {
+    background: var(--fill);
+    border-left: 3px solid var(--you);
+    border-radius: 0 3px 3px 0;
+    padding: 12px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .update span {
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--you);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .update p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--ink);
+  }
+
+  /* ---------- 本周：趋势 ---------- */
+
+  .trends {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+  }
+
+  .trend {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .trend h3 {
+    margin: 0;
+    font-size: clamp(23px, 6vw, 27px);
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--ink);
+    letter-spacing: -0.005em;
+  }
+
+  /* 阶段条：四段，亮起当前所在的那段 */
+  .stage {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3px;
+  }
+
+  .stage i {
+    font-style: normal;
+    font-size: 12.5px;
+    font-weight: 600;
+    text-align: center;
+    padding: 7px 2px;
+    background: var(--fill);
+    color: var(--ink-faint);
+    line-height: 1.5;
+    border-radius: 2px;
+  }
+
+  /* 亮起的那段用底色做字，浅色主题下是白字，深色主题下是深字——两边都够对比 */
+  .stage i.on { color: var(--paper); }
+
+  .stage.up   i.on { background: var(--talk); }
+  .stage.hot  i.on { background: var(--you); }
+  .stage.cold i.on { background: var(--tech); }
+
+  .facts {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .facts li {
+    font-size: 16.5px;
+    line-height: 1.8;
+    color: var(--ink-body);
+    padding-left: 18px;
+    position: relative;
+  }
+
+  .facts li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.82em;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--hair);
+  }
+
+  /* 猫笔刀那一段：直接复用 .facts 的圆点列表，只补一个上边距 */
+  .facts.column { margin-top: 40px; }
+
+  .facts b {
+    color: var(--ink);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .verdict {
+    background: var(--fill);
+    border-radius: 4px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .verdict::before {
+    content: "说人话";
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: var(--ink-faint);
+  }
+
+  .verdict p {
+    margin: 0;
+    font-size: 16.5px;
+    line-height: 1.85;
+    color: var(--ink);
+  }
+
+  .verdict strong { font-weight: 700; }
+
+  /* ---------- 尺子 ---------- */
+
+  .ruler {
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .ruler h3 {
+    margin: 0;
+    font-size: clamp(22px, 5.6vw, 26px);
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.4;
+  }
+
+  .ruler p { margin: 0; font-size: 16.5px; line-height: 1.85; }
+
+  .ruler p strong { color: var(--ink); font-weight: 700; }
+
+  .signals {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .signals li {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .signals span {
+    font-size: 16.5px;
+    color: var(--ink);
+    font-weight: 600;
+    line-height: 1.6;
+  }
+
+  .signals em {
+    font-style: normal;
+    font-size: 14.5px;
+    color: var(--ink-faint);
+    line-height: 1.6;
+  }
+
+  .signals li:nth-child(-n+2) em { color: var(--talk); }
+  .signals li:nth-last-child(-n+2) em { color: var(--you); }
+
+  /* ---------- 说明 ---------- */
+
+  .colophon {
+    margin-top: 76px;
+    padding-top: 28px;
+    border-top: 1px solid var(--hair);
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .colophon h2 {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .colophon p {
+    margin: 0;
+    font-size: 15.5px;
+    line-height: 1.8;
+    color: var(--ink-body);
+  }
+
+  .colophon p strong { color: var(--ink); font-weight: 700; }
+
+  .src {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 13px;
+  }
+
+  .src a {
+    color: var(--ink-faint);
+    text-decoration: none;
+    border-bottom: 1px solid var(--hair);
+    padding-bottom: 1px;
+  }
+
+  .src a:hover,
+  .src a:focus-visible { color: var(--talk); border-bottom-color: var(--talk); }
+
+  a:focus-visible { outline: 2px solid var(--talk); outline-offset: 3px; border-radius: 2px; }
+
+  /* 发现服务器上已经跑过新的一轮时浮出来 */
+  .refresh {
+    position: fixed;
+    left: 50%;
+    bottom: calc(24px + env(safe-area-inset-bottom));
+    transform: translateX(-50%);
+    z-index: 10;
+    border: 0;
+    border-radius: 999px;
+    padding: 11px 22px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--paper);
+    background: var(--you);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+    cursor: pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+  }
+
+  @media (max-width: 380px) {
+    .stage i { font-size: 11.5px; padding: 6px 1px; }
+  }
+</style>
+
+<div class="sheet">
+
+  <header class="masthead">
+    <h1>今天 + 本周</h1>
+    <p class="date">2027年1月2日 星期六</p>
+    <p class="updated">最后更新 17:00 · 共 10 条</p>
+  </header>
+
+  <!-- ===================== 今天 ===================== -->
+  <section class="part">
+    <h2>今天</h2>
+
+    <ol class="today">
+      <li>
+        <span class="label tech">科技</span>
+        <h3>苹果手机赶紧升级系统</h3>
+        <p>系统版本在 iOS 27.0 到 27.2.1 的 iPhone 有个漏洞，已经有黑客在网页上试着利用，点开中招的网站就可能被盯上，目前还没确认有人受害。打开“设置—通用—软件更新”，升到 27.3.1 或更新的版本。家里老人的手机也帮着看一眼。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>明天返程，下午最堵</h3>
+        <p>元旦高速不免费。多地预计明天（3 日）下午到晚上是返程高峰，大致 13 点到 20 点，能上午走就上午走。今晚到明早重庆、四川东部、贵州北部有大雾，在这些地方开车的放慢点。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>房贷月供元旦多半没变</h3>
+        <p>很多房贷每年 1 月 1 日按最新基准利率重算一次，但这个基准已经 19 个月没动，所以月供大多跟原来一样。如果你的利率比现在新办房贷高出一大截，可以问问银行能不能申请调低，批不批看银行。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>隐藏门把手的车要留心</h3>
+        <p>今年起，新申请上市的车型要按新国标做门把手，车门里外都得能用手机械拉开，老车型有过渡期。已经买了隐藏式门把手车的不用改装，但要找到车内的应急机械拉手在哪，并告诉常坐车的家人。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>百万抗癌针别看错</h3>
+        <p>热搜说的“129 万一针进医保”，是一种叫 CAR-T 的疗法（抽出病人的免疫细胞，改造后打回去打癌细胞）。报销后自付有望在 10 万以内，各地不一样。它只管几类淋巴瘤里符合条件的病人，不是什么癌都能用。</p>
+      </li>
+
+      <li>
+        <span class="label talk">在聊</span>
+        <h3>美国禁中国车，中方要反制</h3>
+        <p>美国签了新法律，今年起不让和中国有关的汽车及车载软件进美国市场，2030 年起连联网硬件也禁。商务部说坚决反对、会采取反制，具体怎么做还没公布。</p>
+      </li>
+
+      <li>
+        <span class="label tech">科技</span>
+        <h3>AI 要立法了，可提意见</h3>
+        <p>人工智能法草案正在公开征求意见，还没生效。里面提到：能替你办事的 AI 助手要讲清楚你授权它做什么、有什么风险，AI 时代劳动者的平等就业和休息权利要保护。关心的话可以去中国人大网看原文、提意见。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>灵活就业参职工医保</h3>
+        <p>《医疗保障法》元旦起施行，鼓励打零工、跑单、自己单干的人参加职工医保（一般比居民医保报得多）。但具体怎么参、有什么条件，还要等配套办法，想转的先问当地医保局。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>军人家属有专用证件了</h3>
+        <p>军人家属证元旦起启用，是电子证件，看病、坐车、上学等享受优待时可以拿它证明身份。现役军人的配偶、父母和符合条件的子女可以自愿申领，配偶的父母和 8 岁以下孩子暂时不行。</p>
+      </li>
+
+      <li>
+        <span class="label talk">在聊</span>
+        <h3>俄乌新年停火两天</h3>
+        <p>俄乌从 12 月 31 日起停火 48 小时，还交换了一批战俘，双方都指责对方违反停火。按之前的约定，1 月 6 日到 8 日东正教圣诞节期间还有一次停火。</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ 猫笔刀（抓不到就整块不输出）============ -->
+  <section class="part">
+    <h2>猫笔刀昨晚说了什么</h2>
+    <p class="sub">《不接电话的张欣，发贴了》 · 1月1日晚</p>
+
+    <ul class="facts column">
+      <li>他刷到一个女护士玩合约交易（借钱放大赌涨跌），用 10 倍杠杆前后亏了 150 万。</li>
+      <li>他说视频可能有剧本，但类似情况见得多了，常有读者私信找他借钱还债。</li>
+      <li>他的态度是不借：发红包结善缘是一回事，替赌徒还债是另一回事。</li>
+      <li>他劝大家别玩输不起的局，别等后果发生了才发现自己扛不住。</li>
+      <li>他认为让人翻不了身的亏损，大多来自频繁买卖，输红眼后人会失去理智。</li>
+      <li>他觉得 A 股当天买、次日才能卖的规矩能让人冷静，监管也因此一直没放开。</li>
+      <li>他做股指期货一年只换 4 次仓，保证金留得足，经常几个月不登录账户。</li>
+      <li>税务局点名 5 人没缴离岸信托（钱放在境外代管）的税，其中有潘石屹妻子张欣。</li>
+      <li>元旦张欣发了和潘石屹的合照。他推测张欣多半知道税务在找，就看愿不愿交。</li>
+      <li>彭博估算仅分红就要补 26 亿，但潘氏夫妇在大陆的资产很可能已经不多。</li>
+      <li>他认为为剩下那点股权强制执行不划算，这事一定还有续集。</li>
+    </ul>
+  </section>
+
+  <!-- ===================== 本周 ===================== -->
+  <section class="part">
+    <h2>本周：什么在冒头，什么在凉</h2>
+
+    <div class="trends">
+
+      <article class="trend">
+        <h3>🆕 新进名单：早咖啡蹦迪</h3>
+        <div class="stage up">
+          <i class="on">刚冒头</i><i>正在起飞</i><i>已经很热</i><i>在降温</i>
+        </div>
+        <div class="verdict">
+          <p>早上去咖啡馆听着电子乐跳舞，喝咖啡不喝酒，蹦完还能接着过白天。国外先火起来，上海、成都已经有小店在办，但没查到大连锁下场。它不算全新，去年就有报道，最近两个月的场次消息也不多，能不能做大还得看。</p>
+        </div>
+      </article>
+
+      <article class="trend">
+        <h3>🆕 新进名单：乱讲PPT</h3>
+        <div class="stage up">
+          <i>刚冒头</i><i class="on">正在起飞</i><i>已经很热</i><i>在降温</i>
+        </div>
+        <div class="verdict">
+          <p>花一两百块上台，现场讲一份从没见过的 PPT，越胡扯越好笑，等于把上班那套拿来解压。国内去年开始有人办，到今年夏天好几个大城市几乎每周都有场子。不过 8 月以后没查到多少新消息。</p>
+        </div>
+      </article>
+
+      <article class="trend">
+        <h3>🆕 新进名单：匹克球</h3>
+        <div class="stage hot">
+          <i>刚冒头</i><i>正在起飞</i><i class="on">已经很热</i><i>在降温</i>
+        </div>
+        <div class="verdict">
+          <p>这个不算新苗头，是名单之前漏了。它有点像网球和乒乓球的混合版，上手容易；全国球场今年翻了一倍多，李宁、安踏这些大牌都进场了。要留个心眼：场地租金贵，有上海球馆说一个月得有一半时间订出去才不亏。</p>
+        </div>
+      </article>
+
+      <article class="trend">
+        <h3>名单全景</h3>
+        <ul class="facts">
+          <li><b>刚冒头</b>　笔尖密逃、数字排毒 / 功能机复兴、NSDR / 非睡眠深度休息、负重徒步、无酒精特调酒、社交跑团、安静读书局、厨房女巫风、拓染、早咖啡蹦迪</li>
+          <li><b>正在起飞</b>　汽车音响改装、笼式网球、无人酒馆、全民观鸟、肌电 / 神经腕带、睡眠旅游、腰旗橄榄球、机器狗当宠物、乱讲PPT</li>
+          <li><b>已经很热</b>　视频播客、网咖 2.0、富养前额叶、旅游兴趣班、人形机器人 / 具身智能、搭子经济 / 付费陪伴、情绪消费 / 体验经济、拼布 / 布艺缝纫、HYROX 混合体能赛、床车旅行、奔县游、匹克球</li>
+          <li><b>在降温</b>　白酒特饮、原生 AI 硬件、拼豆、即时零售、Labubu / 潮玩</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <footer class="colophon">
+    <p class="note">内容为 1 月 1 日至 2 日凌晨。</p>
+
+    <h2>来源</h2>
+    <ul class="src">
+      <li><a href="https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit">iVerify：iPhone 漏洞工具分析</a></li>
+      <li><a href="https://www.thepaper.cn/newsDetail_forward_34825545">澎湃新闻：元旦高速出行提示</a></li>
+      <li><a href="https://www.thepaper.cn/newsDetail_forward_34826577">澎湃新闻：假期大雾预报</a></li>
+      <li><a href="https://m.36kr.com/p/4121463194883716">36氪：元旦房贷月供会不会变</a></li>
+      <li><a href="https://tech.ifeng.com/c/8zFsBxqNYmk">凤凰网：车门把手新国标</a></li>
+      <li><a href="https://news.qq.com/rain/a/20261224A03XKR00">腾讯新闻：抗癌针进医保</a></li>
+      <li><a href="https://www.news.cn/legal/20270101/3c72be7d908e4505b033abf322d6ef63/c.html">新华网：商务部回应美汽车法案</a></li>
+      <li><a href="https://www.stdaily.com/web/gdxw/2027-01/01/content_639523.html">科技日报：人工智能法草案</a></li>
+      <li><a href="https://www.bjnews.com.cn/detail/1798802600129193.html">新京报：医疗保障法施行</a></li>
+      <li><a href="https://m.gmw.cn/2027-01/01/content_1304599999.htm">光明网：军人家属证启用</a></li>
+      <li><a href="https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners">PBS：俄乌新年停火</a></li>
+    </ul>
+  </footer>
+
+</div>
+
+<script>
+// 一天跑三轮，但 GitHub Pages 对 HTML 有 10 分钟缓存 ——
+// 不主动查的话，17:30 打开很可能拿到的还是 11:30 那一版。
+(function () {
+  if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
+
+  var built = "2027-01-02/1";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var shown = false;
+
+  function show() {
+    shown = true;
+    var b = document.createElement("button");
+    b.className = "refresh";
+    b.textContent = "有新内容，点这里刷新";
+    b.onclick = function () {
+      // 带上时间戳绕开缓存，光 reload() 可能还是拿旧的
+      location.replace(location.pathname + "?v=" + Date.now());
+    };
+    document.body.appendChild(b);
+  }
+
+  function check() {
+    if (shown) return;
+    fetch("today.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || shown) return;
+        if ((d.stamp || "") + "/" + ((d.runs || []).length) !== built) show();
+      })
+      .catch(function () {});   // 没网就当无事发生，不要打扰读者
+  }
+
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden) check();
+  });
+  check();
+})();
+</script>
+
+</body>
+</html>
