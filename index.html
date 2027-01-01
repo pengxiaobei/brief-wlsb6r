@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2027年1月1日 星期五</p>
-    <p class="updated">最后更新 07:00 · 共 13 条</p>
+    <p class="updated">最后更新 11:30 · 共 16 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -536,7 +536,29 @@
 
     <ol class="today">
       <li class="newmark">
-        <span>07:00 新增</span>
+        <span>11:30 新增</span>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>老款宝马召回，怕起火</h3>
+        <p>宝马召回近 69 万辆车：给发动机散热的电动水泵，接口老化后可能进水短路，极端情况会起火。涉及部分 2011 到 2019 年生产的 3 系、5 系、X1、X3、X5 等。6 月 30 日起免费处理，开这些车的，拿车架号问 4S 店在不在名单里。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>插混车今年起要交车船税</h3>
+        <p>插电混动和增程车（能充电也能加油的那种）以前免车船税，从今天起按发动机大小收，以前买的车也要交，过去几年不用补。常见的 1.5 升排量一年大约几百元，各省不一样。续保时发现多出这笔钱别奇怪，纯电私家车不受影响。</p>
+      </li>
+
+      <li>
+        <span class="label talk">在聊</span>
+        <h3>恒大地产被裁定破产</h3>
+        <p>广州法院裁定恒大地产集团破产，意思是公司的钱和资产还不上债，要清算分掉。这不等于恒大所有楼盘都停了，房子能不能交主要看各地的“保交楼”（政府盯着把房盖完）。买了恒大房还没收房、或者被欠钱的，留意法院指定的清算组发的公告。</p>
+      </li>
+
+      <li class="divider">
+        <span>07:00 发的</span>
       </li>
 
       <li>
@@ -559,6 +581,10 @@
         <span class="label you">影响你</span>
         <h3>假期头两天猛降温</h3>
         <p>中东部普遍降 6 到 8℃，局地降 16℃ 以上，北方和沿海风大。2 日早上贵州中部、湖南北部、福建北部一带降到零度左右，出门防路面结冰。2 日夜里到 3 日早上川渝和贵州北部有大雾，开车尽量避开。在家取暖记得通风，防煤气中毒。</p>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>气象台今早又发了寒潮预警：到明天早上，上海、浙江大部等地降 6 到 8℃，浙江中东部部分地方能降 8 到 10℃。在这些地方的，出门多穿点。</p>
+        </div>
       </li>
 
       <li>
@@ -717,6 +743,10 @@
       <li><a href="https://sichuan.scol.com.cn/ggxw/202612/83381734.html">四川在线：车厘子价格</a></li>
       <li><a href="https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063">ABC News：特朗普谈伊朗</a></li>
       <li><a href="https://www.nationthailand.com/news/world/40075289">The Nation：油价收盘</a></li>
+      <li><a href="https://www.ithome.com/1/050/553.htm">IT之家：宝马召回</a></li>
+      <li><a href="https://finance.sina.com.cn/wm/2026-12-24/doc-inkffnei7019214.shtml">新浪财经：插混车车船税</a></li>
+      <li><a href="https://news.qq.com/rain/a/20270101A07SZO00">腾讯新闻：恒大地产破产</a></li>
+      <li><a href="https://thepaper.cn/newsDetail_forward_34830313">澎湃新闻：寒潮蓝色预警</a></li>
     </ul>
   </footer>
 
@@ -728,7 +758,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2027-01-01/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2027-01-01/3";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
