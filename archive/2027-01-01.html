@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2027年1月1日 星期五</p>
-    <p class="updated">最后更新 17:00 · 共 11 条</p>
+    <p class="updated">最后更新 07:00 · 共 13 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -535,6 +535,26 @@
     <h2>今天</h2>
 
     <ol class="today">
+      <li class="newmark">
+        <span>07:00 新增</span>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>医保今起多报107种药</h3>
+        <p>新版医保药品目录今天开始执行，多了 107 种药，大多是近 5 年才上市的新药。家里有人长期自费吃贵药的，下次看病问问医生现在能不能报。哪家医院、药店有药，可以在“国家医保服务平台”App 的“医保找药”里查。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>车厘子便宜了，别整箱囤</h3>
+        <p>智利车厘子今年降价明显，批发价比去年低两成左右。但产地天气不好，果子好坏差得大，有人买到又酸又软的。想吃的话先少买一点尝尝，好吃再多买。</p>
+      </li>
+
+      <li class="divider">
+        <span>17:00 发的</span>
+      </li>
+
       <li>
         <span class="label you">影响你</span>
         <h3>假期头两天猛降温</h3>
@@ -563,6 +583,10 @@
         <span class="label you">影响你</span>
         <h3>油价8日可能又要涨</h3>
         <p>国内下次调油价是 1 月 8 日晚 12 点，目前预计每升涨七八分钱。美国在考虑再次大规模打击伊朗（还没拍板），国际油价一天涨了约 5%，真打起来后面可能涨得更多。一箱油眼下只差几块钱，不用专门排队。</p>
+        <div class="update">
+          <span>07:00 更新</span>
+          <p>特朗普说眼下没有马上要打伊朗的打算，但也说就算要打也不会提前讲。国际油价 12 月 31 日收盘涨了约 7%，8 日调价这事还得接着看。</p>
+        </div>
       </li>
 
       <li>
@@ -689,6 +713,10 @@
       <li><a href="https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/">Fortune：Gemini 代码被盗</a></li>
       <li><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7090249.htm">中国政府网：新年贺词</a></li>
       <li><a href="https://www.devdiscourse.com/article/international/4026421-us-lawmakers-experts-question-trumps-claim-of-deadly-threat-from-cuba">Devdiscourse：古巴威胁说法受质疑</a></li>
+      <li><a href="https://www.xinhuanet.com/politics/20261224/8cce4e236ef041cf942e04e3928aee96/c.html">新华网：医保目录上新</a></li>
+      <li><a href="https://sichuan.scol.com.cn/ggxw/202612/83381734.html">四川在线：车厘子价格</a></li>
+      <li><a href="https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063">ABC News：特朗普谈伊朗</a></li>
+      <li><a href="https://www.nationthailand.com/news/world/40075289">The Nation：油价收盘</a></li>
     </ul>
   </footer>
 
@@ -700,7 +728,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2027-01-01/1";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2027-01-01/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
