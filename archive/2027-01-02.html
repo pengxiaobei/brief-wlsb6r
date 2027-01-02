@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2027年1月2日 星期六</p>
-    <p class="updated">最后更新 07:00 · 共 12 条</p>
+    <p class="updated">最后更新 11:30 · 共 15 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -536,13 +536,39 @@
 
     <ol class="today">
       <li class="newmark">
-        <span>07:00 新增</span>
+        <span>11:30 新增</span>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>宝马大召回，查查你的车</h3>
+        <p>宝马召回近69万辆车，主要是2011到2019年间生产的3系、5系、X1等，有个给发动机散热的水泵接头可能开裂短路，不排除起火。今年6月30日起免费处理。开这几款的，拿车架号问问4S店在不在名单里。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>低价火车票别碰</h3>
+        <p>二手平台上所谓“内部折扣票”，会要你的12306账号密码，骗子再拿诈骗来的赃款替你买票，你的账号就成了洗钱工具。买票只走12306官网或官方App，账号密码别给任何人。给过别人的，赶紧改密码。</p>
+      </li>
+
+      <li>
+        <span class="label talk">在聊</span>
+        <h3>未婚生女被停分红</h3>
+        <p>广州增城一名女子未婚生女后，被村里停发集体分红，法院判母女照样有份。村里开会投票仍以18比2拒绝，当地街道表示会督促落实。遇到类似情况的可以记住：村规和投票大不过法律和判决。</p>
+      </li>
+
+      <li class="divider">
+        <span>07:00 发的</span>
       </li>
 
       <li>
         <span class="label you">影响你</span>
         <h3>美以又大举空袭伊朗</h3>
         <p>美国和以色列今天（2 日）对伊朗发动新一轮大规模空袭，伊朗发射导弹反击，海湾几国也拉了警报。近期要去中东或经迪拜、多哈转机的，出发前先向航空公司确认航班。国际油价因元旦休市还没反应，有分析认为开市后可能大涨。国内 8 日晚调油价（原本预计小涨），油快用完的可以赶在那之前加。</p>
+        <div class="update">
+          <span>11:30 更新</span>
+          <p>战火波及海湾：迪拜拦截导弹掉下的碎片造成至少1人死亡，卡塔尔航空取消了多趟航班，包括多哈往返伦敦、巴黎的部分班次。伊朗还威胁打击接待油轮的海湾石油码头，油价大涨的风险更高了。要经迪拜、多哈的，能改道就改道。</p>
+        </div>
       </li>
 
       <li>
@@ -711,6 +737,10 @@
       <li><a href="https://news.qq.com/rain/a/20261130A097PG00">腾讯新闻：下一轮油价调整预测</a></li>
       <li><a href="https://m.gmw.cn/2026-12/27/content_1304598727.htm">光明网：个税专项附加扣除确认</a></li>
       <li><a href="https://news.qq.com/rain/a/20261228A04OPO00">腾讯新闻：1月起实施的新规</a></li>
+      <li><a href="https://www.iranintl.com/en/liveblog/202701023937">Iran International：海湾局势实时报道</a></li>
+      <li><a href="https://www.thepaper.cn/newsDetail_forward_34839743">澎湃新闻：最新汽车召回</a></li>
+      <li><a href="https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfwfi4764001.shtml">新浪科技：低价火车票洗钱案</a></li>
+      <li><a href="https://www.thepaper.cn/newsDetail_forward_34840077">澎湃新闻：未婚生女停分红案</a></li>
     </ul>
   </footer>
 
@@ -722,7 +752,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2027-01-02/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2027-01-02/3";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
