@@ -527,7 +527,7 @@
   <header class="masthead">
     <h1>今天 + 本周</h1>
     <p class="date">2027年1月2日 星期六</p>
-    <p class="updated">最后更新 17:00 · 共 10 条</p>
+    <p class="updated">最后更新 07:00 · 共 12 条</p>
   </header>
 
   <!-- ===================== 今天 ===================== -->
@@ -535,6 +535,26 @@
     <h2>今天</h2>
 
     <ol class="today">
+      <li class="newmark">
+        <span>07:00 新增</span>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>美以又大举空袭伊朗</h3>
+        <p>美国和以色列今天（2 日）对伊朗发动新一轮大规模空袭，伊朗发射导弹反击，海湾几国也拉了警报。近期要去中东或经迪拜、多哈转机的，出发前先向航空公司确认航班。国际油价因元旦休市还没反应，有分析认为开市后可能大涨。国内 8 日晚调油价（原本预计小涨），油快用完的可以赶在那之前加。</p>
+      </li>
+
+      <li>
+        <span class="label you">影响你</span>
+        <h3>个税没点确认的快补上</h3>
+        <p>今年的个税抵扣信息（房贷、租房、养娃、养老人这些）本该在去年 12 月 31 日前点确认。没点的话，单位从 1 月起会暂时不给你抵扣，到手工资可能变少。打开“个人所得税”App 补确认就能恢复，就算信息一点没变也要点。</p>
+      </li>
+
+      <li class="divider">
+        <span>17:00 发的</span>
+      </li>
+
       <li>
         <span class="label tech">科技</span>
         <h3>苹果手机赶紧升级系统</h3>
@@ -563,6 +583,10 @@
         <span class="label you">影响你</span>
         <h3>百万抗癌针别看错</h3>
         <p>热搜说的“129 万一针进医保”，是一种叫 CAR-T 的疗法（抽出病人的免疫细胞，改造后打回去打癌细胞）。报销后自付有望在 10 万以内，各地不一样。它只管几类淋巴瘤里符合条件的病人，不是什么癌都能用。</p>
+        <div class="update">
+          <span>07:00 更新</span>
+          <p>新版医保药品目录元旦起正式执行，这次一共新增了 107 种药。家里有人长期自费吃药的，下次看病问问医生，这药现在能不能报。</p>
+        </div>
       </li>
 
       <li>
@@ -681,6 +705,12 @@
       <li><a href="https://www.bjnews.com.cn/detail/1798802600129193.html">新京报：医疗保障法施行</a></li>
       <li><a href="https://m.gmw.cn/2027-01/01/content_1304599999.htm">光明网：军人家属证启用</a></li>
       <li><a href="https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners">PBS：俄乌新年停火</a></li>
+      <li><a href="https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran">PBS：美以新一轮空袭伊朗实时报道</a></li>
+      <li><a href="https://www.chinanews.com.cn/hr/2027/01-02/10758821.shtml">中新网：驻伊朗使馆安全提醒</a></li>
+      <li><a href="https://deeparrival.com/news/iran-airspace-closed-january-2-2027-dubai-doha-flights/">DeepArrival：迪拜、多哈航班影响</a></li>
+      <li><a href="https://news.qq.com/rain/a/20261130A097PG00">腾讯新闻：下一轮油价调整预测</a></li>
+      <li><a href="https://m.gmw.cn/2026-12/27/content_1304598727.htm">光明网：个税专项附加扣除确认</a></li>
+      <li><a href="https://news.qq.com/rain/a/20261228A04OPO00">腾讯新闻：1月起实施的新规</a></li>
     </ul>
   </footer>
 
@@ -692,7 +722,7 @@
 (function () {
   if (location.pathname.indexOf("/archive/") !== -1) return;  // 存档页是死的，不用查
 
-  var built = "2027-01-02/1";   // "<stamp>/<跑过几轮>"，build.py 灌进来
+  var built = "2027-01-02/2";   // "<stamp>/<跑过几轮>"，build.py 灌进来
   var shown = false;
 
   function show() {
